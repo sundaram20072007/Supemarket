@@ -1,0 +1,20 @@
+P101,Amul Taaza Milk,Dairy Products,Amul,30.00,50,Litre,2027-01-15
+P102,Amul Pasteurised Butter,Dairy Products,Amul,58.00,28,Packet,2027-04-20
+P103,Nestle A+ Curd,Dairy Products,Nestle,42.00,4,Cup,2026-12-20
+P104,Shimla Red Apples,Fruits and Vegetables,FreshFarm,160.00,35,Kg,2026-12-18
+P105,Fresh Tomatoes,Fruits and Vegetables,LocalFarm,40.00,45,Kg,2026-12-10
+P106,Robusta Bananas,Fruits and Vegetables,FreshFarm,55.00,30,Dozen,2026-12-12
+P107,Tropicana Orange Juice,Beverages,Tropicana,110.00,24,Litre,2027-06-30
+P108,Tata Tea Gold,Beverages,Tata,145.00,18,Packet,2027-09-15
+P109,Bru Instant Coffee,Beverages,Bru,180.00,3,Jar,2027-11-01
+P110,Lays Classic Salted,Snacks,Lays,20.00,60,Packet,2027-05-10
+P111,Britannia Good Day,Snacks,Britannia,35.00,40,Packet,2027-07-12
+P112,Cadbury Dairy Milk,Snacks,Cadbury,45.00,50,Bar,2027-08-25
+P113,India Gate Basmati Rice,Groceries,India Gate,125.00,40,Kg,2028-02-01
+P114,Tata Sampann Toor Dal,Groceries,Tata Sampann,155.00,25,Kg,2027-10-15
+P115,Fortune Sunflower Oil,Groceries,Fortune,148.00,22,Litre,2027-12-20
+P116,Aashirvaad Whole Wheat Atta,Groceries,Aashirvaad,265.00,0,Packet,2027-05-30
+P117,Dove Cream Beauty Bar,Personal Care,Dove,65.00,32,Piece,2028-03-15
+P118,Colgate Strong Teeth,Personal Care,Colgate,95.00,28,Tube,2028-01-10
+P119,Surf Excel Quick Wash,Household Items,Surf Excel,135.00,20,Packet,2028-06-30
+P120,Vim Dishwash Gel,Household Items,Vim,105.00,26,Bottle,2028-04-18

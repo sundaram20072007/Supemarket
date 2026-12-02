@@ -1,0 +1,6 @@
+BILL1001,P101,Amul Taaza Milk,2,30.00,60.00
+BILL1001,P104,Shimla Red Apples,1,160.00,160.00
+BILL1001,P110,Lays Classic Salted,2,20.00,40.00
+BILL1002,P113,India Gate Basmati Rice,2,125.00,250.00
+BILL1002,P115,Fortune Sunflower Oil,1,148.00,148.00
+BILL1002,P118,Colgate Strong Teeth,1,95.00,95.00
