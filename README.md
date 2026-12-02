@@ -1,6 +1,7 @@
 # Supermarket Management System
 
 **Course:** 22IT321 – Object Oriented Programming  
+**Students:** Sundaram R (Reg. No: 2503917720521112), Sankarasubramanian A (Reg. No: 2503917720521096)  
 **Technology:** Java JDK 17+, Java Swing, Java AWT, Java Collections Framework, Java I/O, SwingWorker  
 **Repository:** https://github.com/sundaram20072007/Supemarket.git  
 

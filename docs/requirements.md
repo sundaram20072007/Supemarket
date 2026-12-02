@@ -2,6 +2,7 @@
 ## Supermarket Management System
 
 **Course:** 22IT321 – Object Oriented Programming  
+**Students:** Sundaram R (Reg. No: 2503917720521112), Sankarasubramanian A (Reg. No: 2503917720521096)  
 **Technology Stack:** Java JDK 17+, Java Swing, Java AWT, Java Collections Framework, Java I/O, SwingWorker  
 **Application Type:** Offline Desktop GUI Application  
 
