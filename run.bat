@@ -22,4 +22,12 @@ if not %COMPILE_STATUS%==0 (
 )
 
 echo Compilation successful. Launching Supermarket Management System...
-java -cp out com.supermarket.Main
+set "JAVA_EXE=java"
+for /f "delims=" %%j in ('where javac 2^>nul') do (
+    if exist "%%~dpjjava.exe" (
+        set "JAVA_EXE=%%~dpjjava.exe"
+        goto :run_app
+    )
+)
+:run_app
+"%JAVA_EXE%" -cp out com.supermarket.Main
