@@ -2,12 +2,18 @@
 setlocal enabledelayedexpansion
 
 if not exist out mkdir out
+if exist sources.txt del sources.txt
 
 echo Compiling Java source files...
-dir /s /b src\*.java > sources.txt
+for /r src %%f in (*.java) do (
+    set "filepath=%%f"
+    set "filepath=!filepath:\=/!"
+    echo "!filepath!" >> sources.txt
+)
+
 javac -d out @sources.txt
 set COMPILE_STATUS=%ERRORLEVEL%
-del sources.txt
+if exist sources.txt del sources.txt
 
 if not %COMPILE_STATUS%==0 (
     echo.
